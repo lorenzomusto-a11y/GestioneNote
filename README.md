@@ -1,0 +1,2 @@
+# GestioneNote
+Esercizio Gestione Note
